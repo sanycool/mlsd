@@ -1,0 +1,168 @@
+{
+  "schedule": "weekly or confirmed mature MAE>3.2h; PSI alone requests investigation",
+  "owner": "author of the lab acting as ML engineer; local simulation gate",
+  "train": {
+    "start": "2026-02-20T00:00:00+00:00",
+    "end": "2026-03-06T00:00:00+00:00",
+    "snapshot": "2026-03-06T00:00:00+00:00",
+    "n": 2787,
+    "excluded_immature": 573
+  },
+  "calibration": {
+    "start": "2026-03-06T00:00:00+00:00",
+    "end": "2026-03-13T00:00:00+00:00",
+    "snapshot": "2026-03-13T00:00:00+00:00",
+    "n": 1110,
+    "excluded_immature": 570
+  },
+  "holdout": {
+    "start": "2026-03-13T00:00:00+00:00",
+    "end": "2026-03-20T00:00:00+00:00",
+    "snapshot": "2026-03-27T01:00:00+00:00",
+    "n": 1680
+  },
+  "champion": {
+    "n": 1680,
+    "positive_targets": 1680,
+    "underestimated_n": 842,
+    "mae_hours": 2.3108860492426877,
+    "underestimate_mean_all_hours": 1.1191193212903192,
+    "underestimate_mean_conditional_hours": 2.2329221612443426,
+    "underestimate_p95_hours": 4.811193810644813,
+    "coverage_90": 0.9047619047619048,
+    "mean_interval_width_hours": 9.95703806269745
+  },
+  "candidate": {
+    "n": 1680,
+    "positive_targets": 1680,
+    "underestimated_n": 868,
+    "mae_hours": 2.3168308660902097,
+    "underestimate_mean_all_hours": 1.199794026383977,
+    "underestimate_mean_conditional_hours": 2.322181986549633,
+    "underestimate_p95_hours": 4.961810621277876,
+    "coverage_90": 0.888095238095238,
+    "mean_interval_width_hours": 9.331039563816233
+  },
+  "interval": {
+    "baseline_minus_candidate_hours": -0.005944816847522135,
+    "ci95": [
+      -0.014051620651335176,
+      0.0022639301352679934
+    ],
+    "blocks": 7,
+    "unit": "UTC day",
+    "repeats": 1999
+  },
+  "mandatory_slices": [
+    {
+      "slice": "all",
+      "n": 1680,
+      "status": "ok",
+      "positive_targets": 1680,
+      "underestimated_n": 868,
+      "mae_hours": 2.3168308660902097,
+      "underestimate_mean_all_hours": 1.199794026383977,
+      "underestimate_mean_conditional_hours": 2.322181986549633,
+      "underestimate_p95_hours": 4.961810621277876,
+      "coverage_90": 0.888095238095238,
+      "mean_interval_width_hours": 9.331039563816233
+    },
+    {
+      "slice": "distance>=700",
+      "n": 1680,
+      "status": "ok",
+      "positive_targets": 1680,
+      "underestimated_n": 868,
+      "mae_hours": 2.3168308660902097,
+      "underestimate_mean_all_hours": 1.199794026383977,
+      "underestimate_mean_conditional_hours": 2.322181986549633,
+      "underestimate_p95_hours": 4.961810621277876,
+      "coverage_90": 0.888095238095238,
+      "mean_interval_width_hours": 9.331039563816233
+    },
+    {
+      "slice": "distance<700",
+      "n": 0,
+      "status": "insufficient_data"
+    },
+    {
+      "slice": "rain",
+      "n": 486,
+      "status": "ok",
+      "positive_targets": 486,
+      "underestimated_n": 239,
+      "mae_hours": 2.2934921024984694,
+      "underestimate_mean_all_hours": 1.0897681727072455,
+      "underestimate_mean_conditional_hours": 2.2160139411536464,
+      "underestimate_p95_hours": 4.308951242629048,
+      "coverage_90": 0.8888888888888888,
+      "mean_interval_width_hours": 9.331039563816233
+    },
+    {
+      "slice": "dry",
+      "n": 1194,
+      "status": "ok",
+      "positive_targets": 1194,
+      "underestimated_n": 629,
+      "mae_hours": 2.3263305638335816,
+      "underestimate_mean_all_hours": 1.2445784190865663,
+      "underestimate_mean_conditional_hours": 2.3625224680275996,
+      "underestimate_p95_hours": 5.151799903724153,
+      "coverage_90": 0.8877721943048577,
+      "mean_interval_width_hours": 9.331039563816233
+    },
+    {
+      "slice": "load>=0.8",
+      "n": 317,
+      "status": "ok",
+      "positive_targets": 317,
+      "underestimated_n": 151,
+      "mae_hours": 2.404622551556056,
+      "underestimate_mean_all_hours": 1.2034794842640455,
+      "underestimate_mean_conditional_hours": 2.526509910673526,
+      "underestimate_p95_hours": 5.041793280597262,
+      "coverage_90": 0.8801261829652997,
+      "mean_interval_width_hours": 9.331039563816235
+    }
+  ],
+  "service": {
+    "mode": "retrained_fused",
+    "n": 300,
+    "median_ms": 2.4005002342164516,
+    "p95_ms": 3.2447499223053455,
+    "rss_before_bytes": 211611648,
+    "rss_after_bytes": 211611648,
+    "errors": 0,
+    "degraded": 0,
+    "completed_rps": 20.191966369714248
+  },
+  "decision": {
+    "accepted": false,
+    "checks": {
+      "mae_absolute": true,
+      "mae_vs_champion": true,
+      "noninferiority_ci": true,
+      "coverage": true,
+      "interval_width": true,
+      "service_p95": true,
+      "service_errors": true,
+      "mandatory_slices": false
+    },
+    "slice_checks": {
+      "distance>=700": true,
+      "distance<700": false,
+      "rain": true,
+      "dry": true,
+      "load>=0.8": true
+    }
+  },
+  "active_before": {
+    "bundle": "bundle-v1.json"
+  },
+  "active_after": {
+    "bundle": "bundle-v1.json"
+  },
+  "old_final_test_reused": false,
+  "action": "keep_champion",
+  "rollback": "restore artifacts/active.json to bundle-v1.json; whole compatible bundle"
+}

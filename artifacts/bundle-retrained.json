@@ -1,0 +1,26 @@
+{
+  "version": "delivery-v3-retrained",
+  "data_version": "replay-mature-update-1",
+  "schema_version": "delivery-features-v1",
+  "features": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "numeric_coef": [
+    0.03977449960061435,
+    18.013173213129477
+  ],
+  "intercept": 15.090216156911474,
+  "numeric_impute": [
+    741.2794043108587,
+    0.500793171619092
+  ],
+  "rain_coef": {
+    "dry": -3.093496172564256,
+    "rain": 3.093496172564256
+  },
+  "radius": 4.665519781908117,
+  "fallback_hours": 50.15122158956547,
+  "source_version": "8907f17799d6bdc95805042883de240bad9c6f90dc0ad5815a57c6616f75379b"
+}

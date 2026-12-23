@@ -1,0 +1,51 @@
+{
+  "environment": "project .venv; pinned dependencies pass pip check",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "source_sha256_verified": true,
+  "artifact_checksums_verified": 8,
+  "data_checksums_verified": 2,
+  "http_smoke": {
+    "default": {
+      "health": {
+        "status": "ready",
+        "version": "delivery-v1"
+      },
+      "prediction": {
+        "order_id": "train-000000",
+        "version": "delivery-v1",
+        "schema_version": "delivery-features-v1",
+        "source": "fused",
+        "reason": "ok",
+        "eta_hours": 25.54123586332637,
+        "lower_90": 20.562716831977646,
+        "upper_90": 30.519754894675096,
+        "firm_promise": true
+      }
+    },
+    "pipeline": {
+      "health": {
+        "status": "ready",
+        "version": "delivery-v1"
+      },
+      "prediction": {
+        "order_id": "train-000000",
+        "version": "delivery-v1",
+        "schema_version": "delivery-features-v1",
+        "source": "pipeline",
+        "reason": "ok",
+        "eta_hours": 25.54123586332637,
+        "lower_90": 20.562716831977646,
+        "upper_90": 30.519754894675096,
+        "firm_promise": true
+      }
+    }
+  },
+  "retraining_decision_verified": true,
+  "retraining_release_executed": false,
+  "blocked_slice": {
+    "slice": "distance<700",
+    "n": 0,
+    "status": "insufficient_data"
+  },
+  "tests": "42 passed"
+}

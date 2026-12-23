@@ -1,0 +1,112 @@
+[
+  {
+    "event": "shadow",
+    "n": 240,
+    "max_difference_hours": 0.0,
+    "affects_decisions": false
+  },
+  {
+    "event": "accumulate",
+    "window": 1,
+    "share": 0.1,
+    "candidate_n": 258,
+    "status": "insufficient_data"
+  },
+  {
+    "event": "accumulate",
+    "window": 2,
+    "share": 0.1,
+    "candidate_n": 519,
+    "status": "insufficient_data"
+  },
+  {
+    "event": "accumulate",
+    "window": 3,
+    "share": 0.1,
+    "candidate_n": 771,
+    "status": "insufficient_data"
+  },
+  {
+    "event": "canary_window",
+    "window": 4,
+    "share": 0.1,
+    "candidate_n": 1005,
+    "errors": 0,
+    "error_rate": 0.0,
+    "p95_ms": 0.04713991656899451,
+    "status": "healthy",
+    "virtual_end_seconds": 480.0
+  },
+  {
+    "event": "accumulate",
+    "window": 5,
+    "share": 0.1,
+    "candidate_n": 270,
+    "status": "insufficient_data"
+  },
+  {
+    "event": "accumulate",
+    "window": 6,
+    "share": 0.1,
+    "candidate_n": 531,
+    "status": "insufficient_data"
+  },
+  {
+    "event": "accumulate",
+    "window": 7,
+    "share": 0.1,
+    "candidate_n": 783,
+    "status": "insufficient_data"
+  },
+  {
+    "event": "canary_window",
+    "window": 8,
+    "share": 0.1,
+    "candidate_n": 1011,
+    "errors": 0,
+    "error_rate": 0.0,
+    "p95_ms": 0.05559995770454407,
+    "status": "healthy",
+    "virtual_end_seconds": 960.0
+  },
+  {
+    "event": "stage_passed",
+    "share": 0.1
+  },
+  {
+    "event": "canary_window",
+    "window": 9,
+    "share": 0.5,
+    "candidate_n": 1158,
+    "errors": 62,
+    "error_rate": 0.0535405872193437,
+    "p95_ms": 0.04669984336942434,
+    "status": "unhealthy",
+    "virtual_end_seconds": 1080.0
+  },
+  {
+    "event": "canary_window",
+    "window": 10,
+    "share": 0.5,
+    "candidate_n": 1227,
+    "errors": 62,
+    "error_rate": 0.05052974735126324,
+    "p95_ms": 0.04577008076012135,
+    "status": "rollback",
+    "virtual_end_seconds": 1200.0
+  },
+  {
+    "event": "rollback_and_recovery",
+    "active_version": "delivery-v1",
+    "recovery_requests": 200,
+    "max_difference": 0.0,
+    "bundle_restored": [
+      "data_version",
+      "schema_version",
+      "numeric_coef",
+      "numeric_impute",
+      "rain_coef",
+      "radius"
+    ]
+  }
+]

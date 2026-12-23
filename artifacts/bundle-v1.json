@@ -1,0 +1,26 @@
+{
+  "version": "delivery-v1",
+  "data_version": "synthetic-seed-2026-v1",
+  "schema_version": "delivery-features-v1",
+  "features": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "numeric_coef": [
+    0.039924729848622824,
+    17.886458745996418
+  ],
+  "intercept": 15.15546077398038,
+  "numeric_impute": [
+    493.2909420021365,
+    0.5045172272346182
+  ],
+  "rain_coef": {
+    "dry": -3.033305363575944,
+    "rain": 3.0333053635759377
+  },
+  "radius": 4.978519031348725,
+  "fallback_hours": 42.758498542641476,
+  "source_version": "8907f17799d6bdc95805042883de240bad9c6f90dc0ad5815a57c6616f75379b"
+}

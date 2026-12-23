@@ -1,0 +1,42 @@
+{
+  "train": {
+    "start_inclusive": "2026-01-01T00:00:00+00:00",
+    "end_exclusive": "2026-01-22T00:00:00+00:00",
+    "snapshot": "2026-01-22T00:00:00+00:00",
+    "total": 5040,
+    "mature": 4594,
+    "excluded_immature": 446
+  },
+  "valid": {
+    "start_inclusive": "2026-01-22T00:00:00+00:00",
+    "end_exclusive": "2026-01-29T00:00:00+00:00",
+    "snapshot": "2026-01-29T00:00:00+00:00",
+    "total": 1680,
+    "mature": 1244,
+    "excluded_immature": 436
+  },
+  "calibration": {
+    "start_inclusive": "2026-01-29T00:00:00+00:00",
+    "end_exclusive": "2026-02-05T00:00:00+00:00",
+    "snapshot": "2026-02-05T00:00:00+00:00",
+    "total": 1680,
+    "mature": 1259,
+    "excluded_immature": 421
+  },
+  "test": {
+    "start_inclusive": "2026-02-05T00:00:00+00:00",
+    "end_exclusive": "2026-02-12T00:00:00+00:00",
+    "snapshot": "2026-02-19T01:00:00+00:00",
+    "total": 1680,
+    "mature": 1680,
+    "excluded_immature": 0
+  },
+  "replay": {
+    "start_inclusive": "2026-02-20T00:00:00+00:00",
+    "end_exclusive": "2026-03-20T00:00:00+00:00",
+    "snapshot": "2026-03-27T01:00:00+00:00",
+    "total": 6720,
+    "mature": 6720,
+    "excluded_immature": 0
+  }
+}

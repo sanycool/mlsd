@@ -1,0 +1,44 @@
+{
+  "test": {
+    "constant": {
+      "n": 1680,
+      "positive_targets": 1680,
+      "underestimated_n": 877,
+      "mae_hours": 11.109488643187337,
+      "underestimate_mean_all_hours": 5.628021480892951,
+      "underestimate_mean_conditional_hours": 10.7811585950971,
+      "underestimate_p95_hours": 22.072798137042504
+    },
+    "linear": {
+      "n": 1680,
+      "positive_targets": 1680,
+      "underestimated_n": 831,
+      "mae_hours": 2.3721792143332605,
+      "underestimate_mean_all_hours": 1.1637559958938661,
+      "underestimate_mean_conditional_hours": 2.352719702890126,
+      "underestimate_p95_hours": 4.799921547053037,
+      "coverage_90": 0.9029761904761905,
+      "mean_interval_width_hours": 9.95703806269745
+    },
+    "boosting": {
+      "n": 1680,
+      "positive_targets": 1680,
+      "underestimated_n": 855,
+      "mae_hours": 2.4415263616366105,
+      "underestimate_mean_all_hours": 1.1964307660342108,
+      "underestimate_mean_conditional_hours": 2.350881505190028,
+      "underestimate_p95_hours": 4.938771495779382
+    }
+  },
+  "paired_block_bootstrap": {
+    "baseline_minus_candidate_hours": 8.737309428854077,
+    "ci95": [
+      8.392110189394112,
+      9.11016109142122
+    ],
+    "blocks": 7,
+    "unit": "UTC day",
+    "repeats": 1999
+  },
+  "interval_method": "split conformal; separate mature calibration period; no test tuning"
+}

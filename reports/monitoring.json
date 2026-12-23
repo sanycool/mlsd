@@ -1,0 +1,22 @@
+{
+  "distribution_incident": {
+    "injected": "replay day 8: distance U(0,1000) -> U(700,1000)",
+    "first_alarm": {
+      "day": "2026-02-27T00:00:00+00:00",
+      "n": 240,
+      "distance_psi": 3.496485591322223,
+      "drift_alarm": true,
+      "early_ready_fraction": 0.0,
+      "early_quality_rows": 0,
+      "late_ready_fraction": 1.0,
+      "late_quality_rows": 240,
+      "mature_mae_hours": 2.3314310927382964,
+      "quality_alarm": false,
+      "action": "validate_contract_then_wait_for_mature_quality"
+    },
+    "observations_to_detect": 240,
+    "mature_quality_alarms": 0,
+    "interpretation": "Composition drift is not evidence of conditional quality deterioration; contract checked separately."
+  },
+  "cohort_policy": "UTC prediction day closes at day end + 168h + 1h; no immature targets treated as zero"
+}

@@ -1,0 +1,27 @@
+{
+  "seed": 2026,
+  "orders_per_day": 240,
+  "distance_distribution": "uniform",
+  "distance_min": 0,
+  "distance_max": 1000,
+  "load_distribution": "uniform",
+  "load_min": 0,
+  "load_max": 1,
+  "rain_probability": 0.3,
+  "target": {"intercept": 12, "distance": 0.04, "load": 18, "rain": 6, "noise_std": 3, "min": 1, "max": 168},
+  "periods": {
+    "train": ["2026-01-01", "2026-01-22", "2026-01-22"],
+    "valid": ["2026-01-22", "2026-01-29", "2026-01-29"],
+    "calibration": ["2026-01-29", "2026-02-05", "2026-02-05"],
+    "test": ["2026-02-05", "2026-02-12", "2026-02-19T01:00:00Z"],
+    "replay": ["2026-02-20", "2026-03-20", "2026-03-27T01:00:00Z"]
+  },
+  "slices": {"long_distance_km": 700, "high_load": 0.8, "minimum_n": 80},
+  "selection_tolerance_hours": 0.05,
+  "bootstrap_repeats": 1999,
+  "service": {"p95_budget_ms": 100, "rps": 20, "feature_timeout_ms": 20, "max_concurrent": 16},
+  "benchmark": {"warmup": 20, "repeats": 3, "requests_per_repeat": 100, "workers": 8},
+  "release": {"min_requests": 1000, "error_rate_limit": 0.01, "bad_windows": 2, "shares": [0.1, 0.5], "window_requests": 2400},
+  "monitor": {"psi_limit": 0.2, "mae_limit_hours": 3.2, "cohort_delay_hours": 169},
+  "retrain": {"max_mae_hours": 3.2, "max_regression_hours": 0.1, "min_coverage": 0.85, "max_interval_width_hours": 15}
+}

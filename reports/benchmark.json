@@ -1,0 +1,56 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 12,
+    "ram_bytes": 34281185280,
+    "python": "3.13.5"
+  },
+  "boundary": "scheduled client start through HTTP response body read; includes queueing, feature lookup, transform, model and JSON",
+  "threads": 1,
+  "rps": 20,
+  "benchmark": {
+    "warmup": 20,
+    "repeats": 3,
+    "requests_per_repeat": 100,
+    "workers": 8
+  },
+  "measurements": [
+    {
+      "mode": "pipeline",
+      "n": 300,
+      "median_ms": 4.902849905192852,
+      "p95_ms": 6.007200316525996,
+      "rss_before_bytes": 200364032,
+      "rss_after_bytes": 202113024,
+      "errors": 0,
+      "degraded": 0,
+      "completed_rps": 20.177927756035466,
+      "model_only_p95_ms": 4.208889976143837,
+      "model_only_median_ms": 3.994049970060587,
+      "model_python_peak_bytes": 632461,
+      "artifact_bytes": 3493,
+      "mae_hours": 2.3721792143332605
+    },
+    {
+      "mode": "fused",
+      "n": 300,
+      "median_ms": 2.300699707120657,
+      "p95_ms": 2.9862097930163145,
+      "rss_before_bytes": 202469376,
+      "rss_after_bytes": 202661888,
+      "errors": 0,
+      "degraded": 0,
+      "completed_rps": 20.189209775316915,
+      "model_only_p95_ms": 0.005805259570479393,
+      "model_only_median_ms": 0.004999805241823196,
+      "model_python_peak_bytes": 8448,
+      "artifact_bytes": 642,
+      "mae_hours": 2.3721792143332605
+    }
+  ],
+  "max_prediction_difference": 1.4210854715202004e-14,
+  "chosen": "fused",
+  "memory_note": "shared process RSS (server+client); tracemalloc is model-only Python peak, not full native peak",
+  "scope": "на машине замера; на другой — иначе; localhost HTTP, in-memory feature store"
+}

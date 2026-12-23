@@ -1,0 +1,20 @@
+[project]
+name = "delivery-final"
+version = "1.0.0"
+description = "Reproducible delivery ETA lab"
+requires-python = ">=3.13,<3.14"
+dynamic = ["dependencies"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["src*", "data*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,56 @@
+{
+  "injected": "candidate adapter removes required distance_km on 5% of its requests",
+  "first_error": {
+    "request_id": "1-19200",
+    "window": 9,
+    "virtual_seconds": 960.0,
+    "user_id": "replay-u1920",
+    "version": "delivery-v2",
+    "assigned": "candidate",
+    "error": 1,
+    "reason": "missing:distance_km",
+    "latency_ms": 0.0065998174250125885,
+    "contract_fault": true
+  },
+  "bad_evidence_windows": [
+    {
+      "event": "canary_window",
+      "window": 9,
+      "share": 0.5,
+      "candidate_n": 1158,
+      "errors": 62,
+      "error_rate": 0.0535405872193437,
+      "p95_ms": 0.04669984336942434,
+      "status": "unhealthy",
+      "virtual_end_seconds": 1080.0
+    },
+    {
+      "event": "canary_window",
+      "window": 10,
+      "share": 0.5,
+      "candidate_n": 1227,
+      "errors": 62,
+      "error_rate": 0.05052974735126324,
+      "p95_ms": 0.04577008076012135,
+      "status": "rollback",
+      "virtual_end_seconds": 1200.0
+    }
+  ],
+  "recovery": {
+    "event": "rollback_and_recovery",
+    "active_version": "delivery-v1",
+    "recovery_requests": 200,
+    "max_difference": 0.0,
+    "bundle_restored": [
+      "data_version",
+      "schema_version",
+      "numeric_coef",
+      "numeric_impute",
+      "rain_coef",
+      "radius"
+    ]
+  },
+  "clean_promotion_executed": true,
+  "observations_to_first_signal": 1,
+  "note": "virtual 20rps; requests replayed as load-amplified retries, no wall-clock throughput claim"
+}

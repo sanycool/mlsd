@@ -1,0 +1,29 @@
+{
+  "seed": 2026,
+  "code_sha256": "8907f17799d6bdc95805042883de240bad9c6f90dc0ad5815a57c6616f75379b",
+  "config_sha256": "d751bb9f883debc42b01311a4e645f3ec9ab7c03bbc3e0b567062bd0ca702992",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.6.0",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1"
+  },
+  "files": {
+    "active.json": "5e6ef095a9b302511217d52681dbf17361373377078ead1b55faf3a9a284f4d5",
+    "approved-update.json": "261fe5697839f0430a8774c63e74404cccecf20fab080367c873db9acc30a5a1",
+    "bundle-retrained.json": "4a3d112e303705f3de91cfc10469e51273cb05497573dafd199b9f1c9d8b3a09",
+    "bundle-v1.json": "975a4ec804bd03c2c1d8f63f6451bbba0eb8317a45ecb08a58dccf3f96198760",
+    "bundle-v2.json": "eb87d6250768ec1f46a0c5c0123fc821f2a0c2d86d8d89e286b1ffd9ecaf8c27",
+    "pipeline.joblib": "a4928ca4be375e0a756a051aa7b5f15c48955b955d27c29e46e4e82f573dc0d0",
+    "retrained.joblib": "48782cf3e79e14490708c9779752cf26efb4faed996328b6be36a0d190b0d50d",
+    "runtime.json": "5cc51e319c9e56f3456b43c42c821c4bf83d63704ea06b0a1a9726d98c63c2f4"
+  },
+  "data_checksums": {
+    "orders.csv": "07b1c9c675bed08da5107fa7e092d0542e8a893d1bde1b3fec0ee9b0235ef5af",
+    "warehouse_events.csv": "ab1c461ae468e4c80587d7cbc6260931f30ce03f723f678bf8701f0b5c7e5233"
+  }
+}

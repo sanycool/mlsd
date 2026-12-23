@@ -1,0 +1,30 @@
+{
+  "rule": "first within 0.05h of best validation MAE and p95<=100ms",
+  "chosen": "linear",
+  "candidates": [
+    {
+      "model": "constant",
+      "valid_mae_hours": 10.9158085893255,
+      "predict_p95_ms": 17.85428528673947,
+      "fit_seconds": 0.042419500183314085,
+      "pickle_bytes": 2281
+    },
+    {
+      "model": "linear",
+      "valid_mae_hours": 2.2906563441754737,
+      "predict_p95_ms": 19.254240044392645,
+      "fit_seconds": 0.021312500350177288,
+      "pickle_bytes": 2456
+    },
+    {
+      "model": "boosting",
+      "valid_mae_hours": 2.374603337723114,
+      "predict_p95_ms": 19.868695107288655,
+      "fit_seconds": 0.08146470040082932,
+      "pickle_bytes": 183175
+    }
+  ],
+  "conformal_radius_hours": 4.978519031348725,
+  "calibration_n": 1259,
+  "test_used_for_selection": false
+}
